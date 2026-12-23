@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/ScottGibb/Train-Driver-Hardware/compare/v1.1.0...v1.1.1) (2026-12-23)
+
+
+### Bug Fixes
+
+* **erc:** identify rectifier and Blue Pill power sources ([9de2628](https://github.com/ScottGibb/Train-Driver-Hardware/commit/9de26281bdb98e2344ecae7ba0a7f43253bdc63f))
+
 ## [1.1.0](https://github.com/ScottGibb/Train-Driver-Hardware/compare/v1.0.0...v1.1.0) (2026-04-19)
 
 ### Features
